@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carreteras de A Coruña</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-inversion" data-tab="inversion" aria-controls="panel-inversion" aria-selected="true">Inversión</button>
+      <button role="tab" id="tab-trafico" data-tab="trafico" aria-controls="panel-trafico" aria-selected="false" tabindex="-1">Tráfico</button>
+      <button role="tab" id="tab-incidencias" data-tab="incidencias" aria-controls="panel-incidencias" aria-selected="false" tabindex="-1">Incidencias</button>
+      <button role="tab" id="tab-indice" data-tab="indice" aria-controls="panel-indice" aria-selected="false" tabindex="-1">Índice</button>
+      <button role="tab" id="tab-prediccion" data-tab="prediccion" aria-controls="panel-prediccion" aria-selected="false" tabindex="-1">Predicción<span class="tab-nota">(orientativo)</span></button>
+    </div>
+
+    <!-- ================= INVERSIÓN ================= -->
+    <section class="panel" id="panel-inversion" role="tabpanel" aria-labelledby="tab-inversion">
+      <h1>Inversión en carreteras</h1>
+      <p class="sub">Provincia de A Coruña · contratos oficiales (18/10–18/11/2026) e inversiones anunciadas en 2025–2026</p>
+      <div class="kpis">
+        <div class="kpi"><b id="k-total">–</b><span>importe localizado</span></div>
+        <div class="kpi"><b id="k-n">–</b><span>actuaciones</span></div>
+        <div class="kpi"><b id="k-roads">–</b><span>carreteras con inversión</span></div>
+        <div class="kpi"><b id="k-conc">–</b><span>concellos con inversión</span></div>
+        <div class="kpi"><b id="k-orig">–</b><span>oficiales / ampliadas</span></div>
+      </div>
+      <h2>Carreteras con más inversión</h2>
+      <ul class="rank" id="rank"></ul>
+      <h2>Concellos con más inversión</h2>
+      <p class="note">Suma de lo repartido en los tramos de 1 km de cada concello (incluye las obras de carretera que pasan por él).</p>
+      <ul class="rank" id="rank-conc"></ul>
+      <p class="note">Cada actuación se reparte a partes iguales entre sus tramos de 1 km: los de su carretera (entre los PK indicados si los hay) o, si no tiene carretera en el IGN, todos los tramos de carretera de sus concellos. El mapa de calor dibuja esa parte a lo largo de cada tramo; el punto de las obras municipales se pone en el centro del concello. Las zonas más rojas concentran más euros.</p>
+      <h2>Actuaciones sin importe o sin ubicación</h2>
+      <div id="nogeo"></div>
+      <h2>Fuentes</h2>
+      <p class="note"><b>Oficiales:</b> BOP A Coruña, BOE, TED y Contratos Públicos de Galicia.<br>
+        <b>Ampliadas:</b> portal del Plan Único (POS+) de la Deputación, acuerdos de pleno de la Deputación, notas de prensa de la Xunta, Orzamentos da Xunta 2026 y prensa local. Cada actuación enlaza a su fuente; la ventana emergente indica si el importe es exacto, anunciado o estimado.<br>
+        Red viaria del IGN-CNIG (RT A Coruña). Las obras activas de la DGT están en la pestaña Incidencias.</p>
+    </section>
+
+    <!-- ================= TRÁFICO ================= -->
+    <section class="panel" id="panel-trafico" role="tabpanel" aria-labelledby="tab-trafico" hidden>
+      <h1>Tráfico en las carreteras</h1>
+      <p class="sub">Provincia de A Coruña · intensidad media diaria (IMD, vehículos/día en los dos sentidos)</p>
+      <div class="kpis">
+        <div class="kpi"><b id="t-km">–</b><span>de la red con aforo</span></div>
+        <div class="kpi"><b id="t-carr">–</b><span>carreteras con aforo</span></div>
+        <div class="kpi"><b id="t-max">–</b><span>IMD máxima (veh/día)</span></div>
+        <div class="kpi"><b id="t-afo">–</b><span>aforos (Estado / Xunta)</span></div>
+      </div>
+      <h2>Carreteras más concurridas</h2>
+      <p class="note">IMD media a lo largo de la carretera. Pulsa una para verla en el mapa.</p>
+      <ul class="rank" id="t-rank"></ul>
+      <h2>Niveles de tráfico</h2>
+      <table class="cob" id="t-niveles"></table>
+      <h2>Cobertura por titular</h2>
+      <table class="cob" id="t-cob"></table>
+      <p class="note">La Deputación da Coruña no publica aforos de su red (carreteras DP-). Las carreteras sin ningún aforo público constan como <b>tráfico muy bajo</b> (500 veh/día estimados, no medidos) y se dibujan con línea discontinua gris.</p>
+      <h2>Cómo se calcula</h2>
+      <p class="note">Cada tramo de 1 km toma la IMD del aforo de su carretera que cae en su punto kilométrico o, si no, del más cercano en la misma carretera. El mapa de calor suma vehículos·km en celdas de unos 200 m: las zonas más rojas son las que concentran más tráfico.</p>
+      <h2>Fuentes</h2>
+      <p class="note"><b>Red del Estado:</b> <a href="https://mapatrafico.transportes.gob.es/2022/" target="_blank" rel="noopener">Ministerio de Transportes, Mapa de tráfico 2022</a> (IMD por tramo).<br>
+        <b>Red autonómica:</b> <a href="https://vivendaeinfraestruturas.xunta.gal/es/estradas/rede-autonomica/datos-trafico" target="_blank" rel="noopener">Xunta de Galicia, Memoria de aforos 2025</a> (IMD por estación).<br>
+        Red viaria del IGN-CNIG (RT A Coruña).</p>
+    </section>
+
+    <!-- ================= INCIDENCIAS ================= -->
+    <section class="panel" id="panel-incidencias" role="tabpanel" aria-labelledby="tab-incidencias" hidden>
+      <h1>Incidencias en las carreteras</h1>
+      <p class="sub" id="i-sub">Provincia de A Coruña · accidentes con víctimas y obras activas de la DGT</p>
+      <div class="kpis">
+        <div class="kpi"><b id="i-sit">–</b><span>accidentes en el mapa</span></div>
+        <div class="kpi"><b id="i-tot">–</b><span>accidentes con víctimas en total</span></div>
+        <div class="kpi"><b id="i-fal">–</b><span>fallecidos (30 días)</span></div>
+        <div class="kpi"><b id="i-hg">–</b><span>heridos graves</span></div>
+        <div class="kpi"><b id="i-obr">–</b><span>obras DGT activas hoy</span></div>
+      </div>
+      <h2>Año</h2>
+      <div class="filtro" id="i-anios" role="group" aria-label="Filtrar accidentes por año"></div>
+      <p class="note">Cada punto es una incidencia: púlsalo para ver sus datos. Usa el control de capas del mapa para mostrar u ocultar cada gravedad y las obras.</p>
+      <h2>Carreteras con más accidentes</h2>
+      <p class="note">Accidentes con víctimas situados en cada carretera. Pulsa una para verlos en el mapa.</p>
+      <ul class="rank" id="i-rank"></ul>
+      <h2>Por año</h2>
+      <table class="cob" id="i-anio"></table>
+      <h2>Tipo de accidente</h2>
+      <table class="cob" id="i-tipo"></table>
+      <h2>Accidentes que no están en el mapa</h2>
+      <p class="note">La DGT no publica coordenadas: cada accidente se sitúa en su carretera con el punto kilométrico y los hitos del IGN. Los que no tienen carretera o PK (casi todos en calles urbanas) siguen en la base de datos, pero no se pueden dibujar.</p>
+      <table class="cob" id="i-sinsit"></table>
+      <h2>Fuentes</h2>
+      <p class="note"><b>Accidentes:</b> <a href="https://www.dgt.es/menusecundario/dgt-en-cifras/" target="_blank" rel="noopener">DGT, microdatos de accidentes con víctimas</a> 2022–2024 (los últimos publicados). Víctimas a 30 días. La DGT no publica el día del mes, solo el mes, el día de la semana y la hora.<br>
+        <b>Obras:</b> DGT DATEX II, obras activas el 18/11/2026.<br>
+        Solo se muestran datos de los últimos 5 años.</p>
+    </section>
+
+    <!-- ================= ÍNDICE ================= -->
+    <section class="panel" id="panel-indice" role="tabpanel" aria-labelledby="tab-indice" hidden>
+      <h1>Índice de necesidad de intervención</h1>
+      <p class="sub">Provincia de A Coruña · INIE de 0 a 100 por tramo de 1 km: cuanto más alto, más prioridad</p>
+      <div class="kpis">
+        <div class="kpi"><b id="x-con">–</b><span>tramos con índice</span></div>
+        <div class="kpi"><b id="x-alta">–</b><span>tramos de prioridad alta o muy alta</span></div>
+        <div class="kpi"><b id="x-medio">–</b><span>INIE medio</span></div>
+        <div class="kpi"><b id="x-max">–</b><span>INIE máximo</span></div>
+      </div>
+      <p class="modo" id="x-modo" aria-live="polite">–</p>
+      <h2>Tramos más prioritarios</h2>
+      <p class="note">Pulsa uno para verlo en el mapa.</p>
+      <ul class="rank" id="x-rank-tramos"></ul>
+      <h2>Carreteras más prioritarias</h2>
+      <p class="note">Media del INIE de sus tramos, ponderada por longitud. Solo carreteras con 3 tramos o más con índice.</p>
+      <ul class="rank" id="x-rank-carr"></ul>
+      <h2>Prioridad</h2>
+      <table class="cob" id="x-prio"></table>
+      <h2>Tramos sin índice</h2>
+      <p class="note">Si falta un dato, el tramo se queda sin índice en lugar de suponer un cero. En el mapa se dibuja en gris discontinuo.</p>
+      <table class="cob" id="x-calidad"></table>
+      <h2>Cómo se calcula</h2>
+      <p class="note">1. Accidentalidad ponderada por gravedad y tasa por 100 millones de vehículos·km:</p>
+      <div class="formula">A = 10·mortales + 5·graves + 2·leves<br>R = A / (IMD · 365 · km) · 10⁸</div>
+      <p class="note">2. Cada factor se lleva a 0–100 con el percentil 95 de todos los tramos (P95), para que los valores extremos no aplasten al resto:</p>
+      <div class="formula" id="x-formulas">S_A = 100 · min(1, R / P95_R)<br>S_T = 100 · min(1, IMD / P95_T)<br>S_I = 100 · (1 − min(1, inversión / P95_I))</div>
+      <p class="note">3. Suma ponderada: primero la seguridad vial, después los usuarios afectados y por último la inversión ya recibida:</p>
+      <div class="formula">INIE = 0,50·S_A + 0,30·S_T + 0,20·S_I</div>
+      <p class="note">Si a un tramo solo le falta la inversión (alguna obra sin importe publicado), el índice se calcula con S_A y S_T, repartiendo su peso. Cálculo en la vista <code>v_tramo_inie</code> de la base de datos.</p>
+    </section>
+
+    <!-- ================= PREDICCIÓN ================= -->
+    <section class="panel" id="panel-prediccion" role="tabpanel" aria-labelledby="tab-prediccion" hidden>
+      <h1>Predicción de inversión <span class="sub">(orientativo)</span></h1>
+      <p class="sub">Provincia de A Coruña · modelo de Machine Learning por tramo de 1 km a partir de sus accidentes y su IMD</p>
+      <div class="aviso" id="p-aviso"><b>Qué predice:</b> la <b>inversión histórica esperada</b> para un tramo con esos accidentes y ese tráfico, aprendida de la inversión registrada en 2025–2026. <b>No es la inversión técnicamente necesaria</b>: no hay datos de necesidades técnicas ni de presupuestos de rehabilitación.</div>
+      <div class="kpis">
+        <div class="kpi"><b id="p-modelo">–</b><span>modelo elegido</span></div>
+        <div class="kpi"><b id="p-r2">–</b><span>R² en datos no vistos</span></div>
+        <div class="kpi"><b id="p-mae">–</b><span>error medio por tramo (MAE)</span></div>
+        <div class="kpi"><b id="p-rmse">–</b><span>RMSE por tramo</span></div>
+        <div class="kpi"><b id="p-falta">–</b><span>tramos donde falta (rojo)</span></div>
+        <div class="kpi"><b id="p-sobra">–</b><span>tramos donde sobra (azul)</span></div>
+      </div>
+      <h2>Cómo leer el mapa</h2>
+      <p class="note">El color compara la inversión que estima el modelo con la registrada en el tramo: <b style="color:#b2182b">rojo</b> = el modelo espera más de la que hay (<b>falta</b>); <b style="color:#2166ac">azul</b> = hay más de la que espera (<b>sobra</b>). El color representa <b>dinero, no riesgo</b>. La inversión registrada es la que la fuente sitúa en su carretera; las obras municipales repartidas por concello no cuentan, porque no se sabe en qué tramo están.</p>
+      <h2>Tramos donde más falta</h2>
+      <ul class="rank" id="p-rank-falta"></ul>
+      <h2>Tramos donde más sobra</h2>
+      <ul class="rank" id="p-rank-sobra"></ul>
+      <h2>Tramos con mayor inversión estimada</h2>
+      <ul class="rank" id="p-rank-est"></ul>
+      <h2>Evaluación de los modelos</h2>
+      <p class="note" id="p-eval-nota">–</p>
+      <table class="cob" id="p-eval"></table>
+      <h2>Ecuación del modelo elegido</h2>
+      <div class="formula" id="p-ecuacion">–</div>
+      <h2>Qué ha aprendido</h2>
+      <p class="note">Cambio en la predicción de un tramo típico al variar una sola cosa:</p>
+      <table class="cob" id="p-efectos"></table>
+      <p class="note" id="p-efectos-nota"></p>
+      <h2>Cómo se entrena</h2>
+      <p class="note">Variables: accidentes mortales, graves y leves (2022–2024) e IMD (modelo A), o accidentalidad ponderada, tasa por 10⁸ veh·km e IMD (modelo B). Objetivo: inversión registrada (€ por tramo de 1 km). Cada uno, como regresión lineal o lineal generalizada de Poisson (no puede dar negativos). La división 80/20 es <b>por carretera</b>, para que los tramos de una misma obra no queden a ambos lados. El modelo se elige con validación cruzada dentro del entrenamiento. Para reentrenar: <code>POST /api/reentrenar</code> o <code>docker compose exec app python3 -m app.analitica.prediccion entrenar</code>.</p>
+    </section>
+  </aside>
+  <div id="map"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.heat/0.2.0/leaflet-heat.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/inversion.js"></script>
+<script src="js/trafico.js"></script>
+<script src="js/incidencias.js"></script>
+<script src="js/indice.js"></script>
+<script src="js/prediccion.js"></script>
+<script src="js/inicio.js"></script>
+</body>
+</html>

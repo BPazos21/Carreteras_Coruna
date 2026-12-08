@@ -1,0 +1,9 @@
+# todo el texto con saltos de línea LF: los ficheros se montan en contenedores Linux
+* text=auto eol=lf
+
+# binarios
+*.gpkg binary
+*.png  binary
+*.jpg  binary
+*.xlsx binary
+*.zip  binary

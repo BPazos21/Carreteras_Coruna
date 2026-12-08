@@ -1,0 +1,189 @@
+﻿estacion;carretera;pk;tipo;nombre;tramo;red;imd_total;pct_pesados
+AC-012(2);AC-012;2;Permanente;Casablanca;Os Castros (AC-12) - Enl. CHUAC;Estructurante;34372;3.3
+AC-012(3);AC-012;3;Permanente;Pedralonga;Enl. CHUAC - A Pasaxe;Estructurante;33870;2.7
+AC-101(4);AC-101;4;Complementaria;As Pontes (AC-101);As Pontes (AC-119) - CP-4401;Complementaria;1642;8.0
+AC-102(4);AC-102;4;Complementaria;Cerdido;Cerdido - Esteiro (AC-566);Complementaria;1031;7.3
+AC-122(2)G1;AC-122;2.58;Móvil (neumática);O Cotillón;Cabanas (N-651) - Limodre (AC-124);Local;3439;2.8
+AC-122(4)G1;AC-122;4.3;Móvil (neumática);A Gallada de Piñeiro;Limodre (AC-124) - A Gallada (AC-133);Local;3128;2.5
+AC-123(0)G4;AC-123;0.08;Móvil (neumática);Franza;Franza (AC-133) - Ares;Local;7263;2.2
+AC-124(0)G3;AC-124;0.43;Móvil (neumática);A Malata;Limodre (AC-122) - Redes;Local;1751;2.7
+AC-129(0)G4;AC-129;0.21;Móvil (neumática);Rilo;Rilo (AC-133) - A Barca (Deput.);Local;270;2.2
+AC-130(2)G1;AC-130;2.25;Móvil (neumática);Simou;Mugardos - Ares;Local;1582;2.8
+AC-131(0)G2;AC-131;0.76;Móvil (neumática);O Baño;Mugardos (AC-133) - O Baño (Deput.);Local;683;1.3
+AC-133(1);AC-133;1;Permanente;Fene (AC-133);Fene (N-651) - Maniños (Estr. Dip);Local;7427;2.6
+AC-133(5)G2;AC-133;5;Móvil (neumática);A Abeleira;Maniños (Estr. Dip) - A Gallada (AC-122);Local;3456;6.9
+AC-133(6);AC-133;6;Complementaria;Piñeiro;A Gallada (AC-122) - Franza (VG-1.2);Local;3184;3.5
+AC-133(7)G5;AC-133;7.58;Móvil (neumática);Regueiro Cego;Franza (VG-1.2) - Rilo (AC-129);Local;4417;6.5
+AC-133(8)G2;AC-133;8.89;Móvil (neumática);A Pedreira;Rilo (AC-129) - Mugardos;Local;1934;6.2
+AC-151(10);AC-151;10;Complementaria;Queixeiro;Ponte da Pedra (AC-144) - Monfero (DP-5003);Local;1184;9.6
+AC-164(2);AC-164;2;Complementaria;Bergondo (AC-164);Guísamo (N-VI ) - Bergondo (AC-162);Estructurante;12365;4.3
+AC-164(7);AC-164;7;Permanente;Insua;Bergondo (AC-162) - Ínsua (N-651);Estructurante;10428;3.4
+AC-211(3);AC-211;3;Permanente;Fonteculler;N/D;Otra;19636;2.3
+AC-214(3)G0;AC-214;3.99;Móvil (neumática);Catro Camiños;Catro Camiños (AC-221) - Cambre;Local;10739;5.7
+AC-221(3);AC-221;3;Permanente;Catro Camiños;San Pedro de Nos (N-VI) - Catro Camiños (AC-214);Local;2743;3.0
+AC-240(10);AC-240;10;Permanente;Touro (AC-240);Burres (N-547) - Fonte Díaz (CP-6602);Local;565;9.2
+AC-250(0);AC-250;0;Permanente;Barciela;Sigüeiro (N-550) - Lavacolla (A-54);Estructurante;4362;8.2
+AC-301(2);AC-301;2;Complementaria;Oín;Padrón (AC-299) - Rois (CP-3302);Complementaria;3414;7.2
+AC-305(0);AC-305;0;Permanente;Dodro;Padrón (AG-11) - Bexo (AC-306);Local;3074;4.5
+AC-305(13);AC-305;13;Permanente;Araño;Bexo (AC-306) - Chorente (DP-7203);Local;2282;4.7
+AC-305(30);AC-305;30;Permanente;Pobra do Caramiñal (AC-305);Boiro (Desvío Enl. Boiro Norte AG-11) - Pobra do;Local;6219;4.3
+AC-306(1);AC-306;1;Complementaria;Bexo;Bexo (AC-305) - O Regueiro (AC-553);Local;485;6.2
+AC-400(24);AC-400;24;Complementaria;Pico Cedeira;Cerceda - A Silva (AC-413);Complementaria;3339;9.8
+AC-400(35);AC-400;35;Permanente;Castiñeiro (AC-400);A Silva (AC-413) - O Empalme (Estda. A Carballo);Complementaria;1948;13.4
+AC-400(72);AC-400;72;Permanente;Pino do Val (AC-400);A Pereira (AC-546) - Pino do Val;Complementaria;3123;9.9
+AC-404(14);AC-404;14;Permanente;Zas;Zas (DP-9304) - Baio (AC-552);Complementaria;2609;6.1
+AC-406(26);AC-406;26;Complementaria;Salgueiroas;Ponte Failde (AC-444) - Parque empresarial de Santa;Estructurante;3812;7.1
+AC-407(0);AC-407;0;Complementaria;Ser;Abuín (AC-406) - Parque empresarial de Santa Comba;Local;460;11.7
+AC-413(5);AC-413;5;Permanente;Lesta;Ordes (CP-5903) - A Silva (AC-400);Complementaria;2100;10.7
+AC-413(19)G2;AC-413;19.08;Móvil (neumática);Monte Grande;A Silva (AC-400) - Sofán (CP-1907);Complementaria;2643;6.6
+AC-413(26)G2;AC-413;26.74;Móvil (neumática);Pinar de Aguiar;Sofán (CP-1907) - Carballo (CP-1905);Complementaria;4703;4.6
+AC-418(5);AC-418;5;Complementaria;Buño;Carballo (AG-55) - Buño Sur (AC-414);Complementaria;9115;5.2
+AC-418(7)G1;AC-418;7.48;Móvil (neumática);A Raxeira;Buño Sur (AC-414) - Buño (AC-419);Complementaria;6979;4.0
+AC-418(9)G2;AC-418;9.48;Móvil (neumática);As Cerdeiras;Buño (AC-419) - Malpica (DP-4307);Complementaria;4454;5.9
+AC-418(15)G0;AC-418;15.44;Móvil (neumática);O Ventorrillo;Malpica (DP-4307) - Malpica;Local;4462;2.2
+AC-419(1)G2;AC-419;1.09;Móvil (neumática);Monte de Lamoso;Buño (AC-418) - Buño (AC-422);Complementaria;4510;10.9
+AC-419(6);AC-419;6;Complementaria;Pardiñas;Buño (AC-422) - Ponteceso (AC-424);Complementaria;4310;5.8
+AC-422(1)G4;AC-422;1.28;Móvil (neumática);Monte Carril;Buño (AC-421) - Buño (AC-419);Local;1289;4.7
+AC-424(1)G2;AC-424;1.04;Móvil (neumática);A Xunqueira;Ponteceso (AC-429) - Corme;Local;1770;3.9
+AC-432(6);AC-432;6;Complementaria;Recesindes;Resesindes (AC-433) - Ponte do Porto;Complementaria;3979;5.9
+AC-433(4)G3;AC-433;4.68;Móvil (neumática);O Castelo;Resesindes (AC-432) - Castrelo (DP-4001);Complementaria;804;4.1
+AC-433(10)G3;AC-433;10.92;Móvil (neumática);Arriba do Agro;Castrelo (DP-4001) - Laxe (AC-429);Complementaria;2556;3.3
+AC-434(0)G1;AC-434;0.93;Móvil (neumática);Cuíña;Cruz do Furco (AC-433) - Praia Traba (Boaño);Local;213;2.8
+AC-440(2);AC-440;2;Complementaria;Berdoias;Berdoias (AC-552) - Muiños;Local;1970;7.9
+AC-441(9);AC-441;9;Complementaria;Baiñas;Pereira (AC-400) - Boudañeira (AC-442);Estructurante;3423;11.4
+AC-444(0)G3;AC-444;0.79;Móvil (neumática);As Bouzas;Negreira (Lím. Concello) - Doumes de Abaixo (AC-544);Local;3716;7.9
+AC-444(4)G2;AC-444;4.58;Móvil (neumática);As Covas;Doumes de Abaixo (AC-544) - San Vicente (A Baña);Complementaria;2772;10.4
+AC-444(9)G2;AC-444;9.89;Móvil (neumática);A Cazola;San Vicente (A Baña) - Ponte Failde (Deput.);Complementaria;1398;15.5
+AC-445(4)G3;AC-445;4.17;Móvil (neumática);San Roque;Cee (AC-550) - Sardiñeiro (VG-1.4);Complementaria;1905;3.8
+AC-445(8)G3;AC-445;8.2;Móvil (neumática);O Furadiño;Sardiñeiro (VG-1.4) - Fisterra;Complementaria;4832;3.9
+AC-456(0)G0;AC-456;0.5;Móvil (neumática);Os vilares;Polígono Industrial do Tambre - Ponte Romaño (Deput.);Complementaria;5522;6.4
+AC-523(0);AC-523;0;Permanente;Ledoño;Culleredo (A-6) - CLTTE Ledoño;Estructurante;13504;11.2
+AC-523(1)G2;AC-523;1.24;Móvil (neumática);Ledoño;CLTTE Ledoño - Glorieta Ledoño;Estructurante;14388;8.0
+AC-523(2)G1;AC-523;2.19;Móvil (neumática);A Ribeira;Glorieta Ledoño - AC-400;Estructurante;11267;9.4
+AC-523(7);AC-523;7;Permanente;Río Anllóns;AC-400 - Cruce da Canteira (CP-1913);Estructurante;9429;10.8
+AC-523(8)G2;AC-523;8.06;Móvil (neumática);Ferreiros;Cruce da Canteira (CP-1913) - O Corgo (AC-400);Estructurante;9807;9.8
+AC-523(11)G4;AC-523;11.12;Móvil (neumática);O Esperón;O Corgo (AC-400) - Esperón (AC-400);Estructurante;8241;10.7
+AC-523(11)G5;AC-523;11.45;Móvil (neumática);A Albarda;Esperón (AC-400) - A Gandarouta (CP-2405);Estructurante;5177;13.8
+AC-523(13)G2;AC-523;13.6;Móvil (neumática);A Gandarouta;A Gandarouta (CP-2405) - Meirama;Estructurante;3733;18.3
+AC-524(5);AC-524;5;Permanente;O Pedrouzo;Enl. A9 - Xanceda (AC-223);Complementaria;3036;11.5
+AC-527(0);AC-527;0;Complementaria;Variante Oleiros (AC-527);Oleiros (AG-13) - Oleiros (DP-1707);Local;5106;2.3
+AC-542(9);AC-542;9;Permanente;Abegondo;Mabegondo (AC-221) - Montouto (AC-222);Complementaria;5830;8.2
+AC-543(0);AC-543;0;Permanente;Vidán;Vidán (Rotonda de Brandía) - Roxos (AC-453);Local;13400;2.4
+AC-543(10)G2;AC-543;10.33;Móvil (neumática);O Souto;Os Anxeles - Gundín (AG-56);Local;2116;3.9
+AC-543(28);AC-543;28;Complementaria;Noia (AC-543);Alvariza (AC-311) - Noia Norte (AC-550);Local;1373;7.7
+AC-544(7);AC-544;7;Permanente;Ponte Maceira;Brión (AC-451) - Negreira (AC-447);Estructurante;11668;7.4
+AC-544(8);AC-544;8;Complementaria;Variante Negreira;Negreira (AC-447) - Enl. Este Negreira;Estructurante;8046;8.5
+AC-549(1);AC-549;1;Complementaria;Orro;Orro (CG-1.5) - Enl. Testal;Estructurante;5389;4.1
+AC-549(4);AC-549;4;Permanente;Taramancos;Enl. Testal - Taramancos (AC-550);Estructurante;3940;4.1
+AC-550(43);AC-550;43;Complementaria;Serres;Muros (DP-5304) - Esteiro (DP-5305);Estructurante;4198;5.0
+AC-552(0);AC-552;0;Permanente;A Grela;A Coruña (A Grela) -Enl. AG-55;Estructurante;43828;5.3
+AC-552(5);AC-552;5;Complementaria;A Maceira (Arteixo);Enl. AG-55 - Glor. de Sabón (AC-415);Estructurante;17796;4.5
+AC-552(8)G1;AC-552;8.33;Móvil (neumática);Agariño;Glor. de Sabón (AC-415) - Arteixo (AC-411);Estructurante;17900;3.4
+AC-552(57);AC-552;57;Permanente;Baio;Baio leste (AG-55) - Baio (AC-404);Complementaria;3822;5.7
+AC-552(87);AC-552;87;Permanente;Cee (AC-552);Dumbría (AC-199) - Cee (VG-1.4);Estructurante;10176;5.4
+AC-554(1);AC-554;1;Complementaria;Riba de Mar (AC-554);Riba de Mar (AC-550) - Enl. Lagoa;Estructurante;5921;4.2
+AC-564(4);AC-564;4;Complementaria;Fonfría;Cabanas (AP-9) - As Neves;Estructurante;5046;8.1
+AC-564(15);AC-564;15;Complementaria;Goente;As Neves - Piñeiral (AC-142);Estructurante;4379;8.5
+AC-566(40);AC-566;40;Complementaria;Campo do Hospital (AC-566);Cedeira - Campo do Hospital (AC-862);Complementaria;1154;7.5
+AC-840(21);AC-840;21;Complementaria;Curtis;Oza dos Ríos (DP-0106) - N-634;Estructurante;4104;11.1
+AC-840(52)G0;AC-840;52.14;Móvil (neumática);O Mesón;Melide (N-547) - Enl. Melide Sur (A-54);Estructurante;7965;10.2
+AC-862(11);AC-862;11;Complementaria;San Sadurniño (AC-862);A Mourela (CP-5503) - Vistalegre (AC-125);Local;2899;6.3
+AC-862(22);AC-862;22;Complementaria;Lamas;San Sadurniño (AC-112) - Felgosas (AC-102);Estructurante;4212;7.9
+AC-862(37);AC-862;37;Complementaria;Campo do Hospital (AC-862);Campo do Hospital (AC-566) - Mera (CP-6121);Estructurante;3104;7.8
+AC-862(58);AC-862;58;Permanente;Espasante;Ladrido (CG-1.3) - O Barqueiro (AC-100);Estructurante;2389;7.2
+AC-934(16);AC-934;16;Complementaria;Mesón;L.P. Lugo - Sobrado (AC-231);Complementaria;660;20.3
+AG-11(0);AG-11;0;Permanente;Lestrobe;Entre ramais oeste - Enlace Padrón (N-550);Estructurante;12823;5.5
+AG-11(2);AG-11;2;Permanente;Dodro (AG-11);Enl. Dodro/Lestrove (AC-305) - Enl. Rois/Imo(DP-3302);Estructurante;13379;5.7
+AG-11(5);AG-11;5;Permanente;Rois (AG-11);Enl. Rois/Imo (DP-3302) - Enl. Bexo (AC-305);Estructurante;13449;5.9
+AG-11(10);AG-11;10;Permanente;Bexo (AG-11);Enl. Bexo (AC-305) - Enl. Catoira (AC-553);Estructurante;12730;6.1
+AG-11(11);AG-11;11;Permanente;Catoira (AG-11);Enl. Catoira (AC-553) - Enl. Rianxo (DP-7203);Estructurante;18094;7.4
+AG-11(17);AG-11;17;Permanente;Rianxo (AG-11);Enl. Rianxo (DP-7203) - Enl. Taragoña;Estructurante;18827;6.8
+AG-11(19);AG-11;19;Permanente;Taragoña (AG-11);Enl. Taragoña - Enl. Boiro Leste;Estructurante;19318;6.5
+AG-11(25);AG-11;25;Permanente;Boiro (AG-11);Enl. Boiro Oeste - Enl. Pobra Norte;Estructurante;14673;6.9
+AG-11(31);AG-11;31;Permanente;Pobra Norte (AG-11);Enl. Pobra norte - Enl. Pobra Sur (AC-302);Estructurante;13967;6.7
+AG-11(34);AG-11;34;Permanente;Pobra Sur (AG-11);Enl. Pobra Sur (AC-302) - Enl. Palmeira (DP-7303);Estructurante;11906;6.0
+AG-11(38);AG-11;38;Permanente;Palmeira (AG-11);Enl. Palmeira (DP-7303) - Ribeira (AC-550);Estructurante;10981;5.9
+AG-13(6);AG-13;6;Complementaria;O Castelo;O Castelo (VG-1.3) - Enl. Oleiros (AC-527);Estructurante;6578;4.3
+AG-22(17);AG-22;17;Permanente;Betote (CG-2.2);Enl. A Pobra de San Xiao (CG-2.2) - Enl. Sarria Norte;Estructurante;8153;10.6
+AG-22(22);AG-22;22;Complementaria;Sarria;Enl. Sarria Norte - Sarria (CG-2.2);Estructurante;5842;13.7
+AG-31(0);AG-31;0;Permanente;O Ribeiro;Saída 217 (A-52) - Enl. A Manchica (OU-0202);Estructurante;6937;5.5
+AG-31(6);AG-31;6;Permanente;A Manchica;Enl. A Manchica (OU-0202) - Enl. Barxa (OU-540);Estructurante;5680;5.2
+AG-31(10);AG-31;10;Permanente;Os Carrís;Enl. Barxa (OU-540) - Enl. Celanova centro;Estructurante;5059;5.3
+AG-31(16);AG-31;16;Permanente;Mandrás;Enl. Celanova centro - Domés (OU-540);Estructurante;2266;6.0
+AG-41(0);AG-41;0;Permanente;Curro;Curro (AP-9) - Enl. Curro (PO-531);Estructurante;13120;9.1
+AG-41(3);AG-41;3;Permanente;Curro (AG-41);Enl. Curro (PO-531) - Enl. Mosteiro(PO-300);Estructurante;22142;6.5
+AG-41(4);AG-41;4;Permanente;Mosteiro (AG-41);Enl. Mosteiro(PO-300) - Enl. Meis(EP-9402);Estructurante;22620;6.6
+AG-41(8);AG-41;8;Permanente;Meis (AG-41);Enl. Meis(EP-9402) - Enl. Ribadumia (VG-4.2);Estructurante;22824;5.8
+AG-41(14);AG-41;14;Permanente;Ribadumia (AG-41);Enl. Ribadumia (VG-4.2) - Enl. Meaño(PO-303);Estructurante;19846;4.7
+AG-41(15);AG-41;15;Permanente;Meaño (AG-41);Enl. Meaño(PO-303) - Enl. Nantes(Pol. Ind);Estructurante;20053;4.8
+AG-41(17);AG-41;17;Permanente;Sanxenxo (AG-41);Enl. Nantes(Pol. Ind) - Enl. Sanxenxo (VG-4.1);Estructurante;20654;3.7
+AG-46(0);AG-46;0;Permanente;Túnel Domaio;Rande (AP-9) - Enl. Domaio (Estda. Dep);Estructurante;18822;3.5
+AG-46(5);AG-46;5;Permanente;Meira;Enl. Domaio (Estda. Dep) - Enl. de Meira;Estructurante;19239;3.5
+AG-53(64);AG-53;64;Permanente;Carballeda;Lím. Provincia - Enl. Piñor (N-525);Estructurante;8392;15.3
+AG-53(71);AG-53;71;Permanente;Lamas;Enl. Piñor (N-525) - Enl. Cea (OU-504);Estructurante;8390;14.5
+AG-53(74);AG-53;74;Permanente;O Seixo;Enl. Cea (OU-504) - Enl. AG-54;Estructurante;8336;16.4
+AG-53(85);AG-53;85;Permanente;A Pedreira;Enl. AG-54 - Enl. Barbantes (A-52);Estructurante;14956;13.1
+AG-54(0);AG-54;0;Permanente;Moleitas;AG-53 - Enl. Maside Centro;Estructurante;7376;8.1
+AG-54(0)G6;AG-54;0.77;Móvil (neumática);Moleitas;AG-53 - Enl. Maside Centro;Estructurante;7605;6.4
+AG-54(2);AG-54;2;Permanente;A Friela;Enl. Maside Centro - O Carballiño (N-541);Estructurante;7212;6.9
+AG-54(2)G5;AG-54;2.11;Móvil (neumática);A Friela;Enl. Maside Centro - O Carballiño (N-541);Estructurante;7447;5.6
+AG-55(3);AG-55;3;Permanente;Meicende;A Coruña (Enl. AC-552) - Enl. AC-15;Estructurante;18629;6.3
+AG-55(6);AG-55;6;Permanente;Peaxe;Enl. AC-15 - Enl. A6;Estructurante;17004;3.6
+AG-55(10);AG-55;10;Permanente;Loureda;Enl. A6 - Enl. Paiosaco;Estructurante;17158;8.8
+AG-55(15);AG-55;15;Permanente;A Xesta;Enl. A6 - Enl. Paiosaco;Estructurante;16651;8.1
+AG-55(24);AG-55;24;Permanente;As Rabuceiras;Enl. Laracha - Enl. Carballo Norte;Estructurante;13602;7.7
+AG-55(28);AG-55;28;Permanente;Lemaio;Enl. Laracha - Enl. Carballo Norte;Estructurante;12782;8.8
+AG-55(34);AG-55;34;Permanente;Os Vilares;Enl. Carballo Centro (AC-414) -Enl. Carballo Sur (AC-;Estructurante;11634;9.9
+AG-55(36);AG-55;36;Permanente;Oca;Enl. Carballo Sur (AC-552) - Enl. Coristanco (DP-2901);Estructurante;8834;7.2
+AG-55(41);AG-55;41;Permanente;Coristanco;Enl. Coristanco (DP-2901) - Enl. Agualada (AC-421);Estructurante;8113;6.2
+AG-55(46);AG-55;46;Permanente;Agualada;Enl. Agualada (AC-421) - Enl. Rempenín (AC-552);Estructurante;7662;6.5
+AG-55(50);AG-55;50;Permanente;Nantón;Enl. Rempenín (AC-552) - Enl. Nantón (AC-552);Estructurante;7156;6.9
+AG-55(54);AG-55;54;Permanente;Anos;Enl. Nantón (AC-552) - Enl. Baio Leste (AC-552);Estructurante;6988;6.4
+AG-55(59);AG-55;59;Permanente;Baio Este;Enl. Baio Leste (AC-552) - Enl. Baio Norte (AC-430);Estructurante;6158;6.7
+AG-56(1);AG-56;1;Permanente;Pardiñas Leste (AG-56);A Rocha (SC-20) - Enl. Pardiñas (AC-522);Estructurante;36973;5.9
+AG-56(3);AG-56;3;Permanente;Pardiñas Oeste (AG-56);Enl. Pardiñas (AC-522) - Enl. Bertamiráns este (AC-543);Estructurante;35707;4.4
+AG-56(6);AG-56;6;Permanente;Bertamiráns Norte (AG-56);Enl. Bertamiráns este (AC-543) - Enl. Bertamiráns norte;Estructurante;29689;4.3
+AG-56(9);AG-56;9;Permanente;Brión Leste (AG-56);Enl. Bertamiráns norte - Enl. Brión (AC-451);Estructurante;19942;5.2
+AG-56(11);AG-56;11;Permanente;Brión Oeste (AG-56);Enl. Brión (AC-451) - Brión (AC-543);Estructurante;12913;4.8
+AG-58(0);AG-58;0;Permanente;Cacheiras (AG-58);Penelas (AG-59) - Cacheiras (AC-841);Estructurante;3839;4.0
+AG-59(0);AG-59;0;Complementaria;Os Tilos (AG-59);Santiago de Compostela (AP-53) - Enl. Tras do Eixo (AG-;Estructurante;14746;5.7
+AG-59(2);AG-59;2;Permanente;Os Verxeles (AG-59);Enl. Tras do Eixo (AG-58) - Enl. CP-8201;Estructurante;10698;6.3
+AG-64(1);AG-64;1;Permanente;A Lavandeira;Ferrol (AC-116) - Enl. P.I. Río do Pozo;Estructurante;7282;5.8
+AG-64(2);AG-64;2;Permanente;Río do Pozo;Ferrol (AC-116) - Enl. P.I. Río do Pozo;Estructurante;7198;7.1
+AG-64(5);AG-64;5;Complementaria;Xubia;Enl. Narón (AC-566) - Enl. Sedes (CP-5404);Estructurante;11557;8.2
+AG-64(7);AG-64;7;Permanente;Leboreira;Enl. Sedes (CP-5404) - Enl. Ortigueira (AC-862);Estructurante;9853;8.0
+AG-64(21);AG-64;21;Permanente;Ramadela;Enl. Igrexafeita (AC-861) - Enl. Espiñaredo (AC-861);Estructurante;5715;12.3
+AG-64(34);AG-64;34;Permanente;A Cañota;Enl. Casco Urb. As Pontes (AC-564) - Enl. Airios (DP-;Estructurante;5989;16.0
+AG-64(43);AG-64;43;Permanente;A Carballosa;Enl. Cabreiros (LU-540) - Enl. Cabodaldea (CP-6509);Estructurante;7034;12.6
+AG-64(54);AG-64;54;Permanente;Vilalba (AG-64);Enl. Cabodaldea (CP-6509) - Vilalba (A-8);Estructurante;6552;13.8
+CG-1.3(32);CG-1.3;32;Complementaria;Variante Ortigueira;Ferreiroas (AC-101) - Enl. Norte Ortigueira (AC-862);Estructurante;1237;9.4
+CG-1.5(21);CG-1.5;21;Permanente;Noia (CG-1.5);Enl. Martelo (AC-543) - Enl. San Paio (AC-543);Estructurante;11009;3.9
+CG-2.1(5);CG-2.1;5;Complementaria;Moreda;Enl. Monforte Oeste (VG-2.1) - Enl. Toiriz-Ferreira (Ctra.;Estructurante;4002;8.3
+CG-2.1(16);CG-2.1;16;Permanente;Escairón (CG-2.1);Enl. Escairón Oeste (LU-616) - Escairón (LU-533);Estructurante;2894;10.0
+CG-2.1(31);CG-2.1;31;Permanente;Chantada (CG-2.1);Enl. Chantada Oeste (LU-213) - Enl. Mondín-Taboada;Estructurante;1899;10.4
+CG-2.2(3);CG-2.2;3;Complementaria;O Corgo (CG-2.2);Lugo (A-6) - Enl. Corgo;Estructurante;8291;9.6
+CG-2.2(9);CG-2.2;9;Complementaria;Maceda (CG-2.2);Enl. Corgo - Enl. Maceda;Estructurante;8275;10.1
+CG-2.2(10);CG-2.2;10;Permanente;Pobra de San Xiao (CG-2.2);Enl. Maceda - Enl. A Pobra de San Xiao (AG-22);Estructurante;8707;10.6
+CG-2.2(25);CG-2.2;25;Permanente;Falbán (CG-2.2);Sarria (AG-22) - Enl. Sarria Sur;Estructurante;4840;14.9
+CG-2.2(29);CG-2.2;29;Complementaria;Oural (CG-2.2);Enl. Sarria Sur - Enl. Oural;Estructurante;5913;12.1
+CG-2.2(45);CG-2.2;45;Complementaria;Ribas Pequenas;Enl. Bóveda (LU-652) - Enl. Monforte Norte (LU-546);Estructurante;4831;10.7
+CG-2.2(54);CG-2.2;54;Permanente;Seoane;Enl. Monforte (LU-P-3202) -     Monforte de Lemos (VG-;Estructurante;3115;13.2
+CG-2.3(3);CG-2.3;3;Complementaria;Xove;San Cibrao (LU-862) - Enl. Xove (LU-862);Estructurante;5175;7.5
+CG-2.3(5)G3;CG-2.3;5.02;Móvil (neumática);Cruceiro;Enl. Xove (LU-862) - Celeiro (LU-862);Estructurante;5864;3.8
+CG-4.2(3);CG-4.2;3;Complementaria;Bustelo;Goián (PO-552) - Tabagón (EP-3302);Estructurante;7883;4.8
+VG-1.2(3);VG-1.2;3;Permanente;Lodairo (VG-1.2);Enl. S. Xoán Piñeiro (AC-122) - Enl. (AC-123);Complementaria;9468;3.2
+VG-1.3(2);VG-1.3;2;Complementaria;Veigue (VG-1.3);A Besta (DP-5815) - Enl. Meirás (AC-183);Estructurante;4400;3.9
+VG-1.5(61);VG-1.5;61;Permanente;Baio Norte;AG-55 - Santa Irena (AC-552);Estructurante;5416;7.8
+VG-1.6(0)G5;VG-1.6;0.15;Móvil (neumática);O Valado;Mosqueiros (AP-53) - Santa Lucía (N-525);Estructurante;3589;6.6
+VG-1.7(0);VG-1.7;0;Permanente;Biduido;Pardiñas (AG-56) - Enl. Biduido(DP-0206);Estructurante;8802;9.3
+VG-1.7(3);VG-1.7;3;Permanente;As;Galanas Norte (VG-1.7)      Enl. Biduido(DP-0206) - As Galanas (N-550);Estructurante;6789;9.1
+VG-3.1(3);VG-3.1;3;Permanente;San Bieito;Saída 217 (A-52) - Noalla (OU-525);Estructurante;2766;16.5
+VG-4.1(24);VG-4.1;24;Permanente;A Lanzada (VG);Enl. Portonovo - A Lanzada (PO-308);Estructurante;10337;4.8
+VG-4.2(1);VG-4.2;1;Permanente;Barrantes (VG-4.2);Glor. Barrantes - Cambados (PO-300);Estructurante;14781;6.7
+VG-4.3(0);VG-4.3;0;Permanente;Cambados (VG-4.3);Cambados (PO-300) - Enl. Cambados (PO-549);Estructurante;16231;5.6
+VG-4.3(4);VG-4.3;4;Complementaria;Enlace Illa;Enl. Illa de Arousa (PO-530) - Enl. Vilagarcía (PO-529);Estructurante;16805;5.3
+VG-4.4(0);VG-4.4;0;Permanente;Marín (VG-4.4);Lourizán (PO-12) - Enl. Casal (EP-0019);Estructurante;8976;3.9
+VG-4.4(11);VG-4.4;11;Complementaria;Ardán (VG-4.4);Enl. A Brea (EP-1202) - Ardán (PO-551);Estructurante;7158;4.1
+VG-4.5(2);VG-4.5;2;Complementaria;"Colexio ""A Rúa"" (VG-4.5)";Enl. Estda. Dep - Cangas (PO-554);Estructurante;7627;3.5
+VG-4.6(0);VG-4.6;0;Complementaria;Monte Leboreiro (VG-4.6);Alto da Portela (PO-551) - Enl. (Estda. Dip);Complementaria;5731;4.7
+VG-4.7(2);VG-4.7;2;Permanente;Vilagarcía (VG-4.7);Carril (PO-548) - Enl. PO-305;Estructurante;5701;9.6

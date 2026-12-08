@@ -1,0 +1,22 @@
+# credenciales locales (se sube .env.example como plantilla)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# GPKG original del IGN sin recortar (290 MB, supera el límite de GitHub; ver docs/fuentes.md)
+datos/fuentes/ign/red_viaria_completo.gpkg
+*.gpkg-journal
+*.gpkg-wal
+*.gpkg-shm
+
+# editores y sistema
+.vscode/
+.idea/
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,249 @@
+﻿archivo;capa;atributo;tipo;descripcion
+red_viaria.gpkg;rt_areactra_s;alta_db;texto;Fecha de alta o modificación en la base de datos
+red_viaria.gpkg;rt_areactra_s;id_areactr;entero;Identificador único del elemento (clave primaria)
+red_viaria.gpkg;rt_areactra_s;id_ptoctra;entero;Clave externa: relaciona el elemento con la tabla rt_puntoctra_p
+red_viaria.gpkg;rt_areactra_s;nombre;texto;Nombre de la infraestructura de carretera
+red_viaria.gpkg;rt_areactra_s;tipo geometria;3D Polygon;
+red_viaria.gpkg;rt_nodoctra_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+red_viaria.gpkg;rt_nodoctra_p;id_nodoctr;entero;Identificador único del elemento (clave primaria)
+red_viaria.gpkg;rt_nodoctra_p;id_ptoctra;decimal;Clave externa: relaciona el elemento con la tabla rt_puntoctra_p
+red_viaria.gpkg;rt_nodoctra_p;id_tramo;entero;Clave externa: relaciona el elemento con la tabla rt_tramo_vial
+red_viaria.gpkg;rt_nodoctra_p;tip_nodocd;texto;Tipo de nodo (descripción)
+red_viaria.gpkg;rt_nodoctra_p;tip_nodoct;entero;Tipo de nodo (código)
+red_viaria.gpkg;rt_nodoctra_p;tipo geometria;3D Point;
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;extension;texto;Complemento del número de portal
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;fuente;entero;Origen de los datos (código)
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;fuented;texto;Origen de los datos (descripción)
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;id_porpk;entero;Identificador único del elemento (clave primaria)
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;id_tramo;entero;Clave externa: relaciona el elemento con la tabla rt_tramo_vial
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;id_vial;entero;Clave externa: relaciona el elemento con la tabla rt_tramo_vial
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;tvia;texto;Tipologías de viales (descripción)
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;nombre;texto;Nombre del vial al que pertenece el portal o el hito kilométrico
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;numero;texto;Número de portal o punto kilométrico
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;sentidopk;entero;Sentido creciente o decreciente de la numeración (código)
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;sentidopkd;texto;Sentido creciente o decreciente de la numeración (descripción)
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;tipo geometria;3D Point;
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;tipo_porpk;entero;Portal / pk (código)
+red_viaria.gpkg;rt_portalpk_p/rt_ppkk_p;tipoporpkd;texto;Portal / pk (descripción)
+red_viaria.gpkg;rt_puntoctra_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+red_viaria.gpkg;rt_puntoctra_p;id_ptoctra;entero;Identificador único del elemento (clave primaria)
+red_viaria.gpkg;rt_puntoctra_p;nombre;texto;Nombre de la infraestructura de carretera
+red_viaria.gpkg;rt_puntoctra_p;servicio;texto;Servicios ofrecidos en las infraestructuras (código)
+red_viaria.gpkg;rt_puntoctra_p;serviciod;texto;Servicios ofrecidos en las infraestructuras (descripción)
+red_viaria.gpkg;rt_puntoctra_p;tipo geometria;3D Point;
+red_viaria.gpkg;rt_puntoctra_p;tipo_infra;entero;Tipología de infraestructura asociada a la red viaria (código)
+red_viaria.gpkg;rt_puntoctra_p;tipo_infrd;texto;Tipología de infraestructura asociada a la red viaria (descripcióni)
+red_viaria.gpkg;rt_tramo_vial;acceso;entero;Restricción de acceso a la vía (código)
+red_viaria.gpkg;rt_tramo_vial;accesod;texto;Restricción de acceso a la vía (descripción)
+red_viaria.gpkg;rt_tramo_vial;alta_db;texto;Fecha de alta o modificación en la base de datos
+red_viaria.gpkg;rt_tramo_vial;calzada;entero;Calzada duplicada o única (código)
+red_viaria.gpkg;rt_tramo_vial;calzadad;texto;Calzada duplicada o única (descripción)
+red_viaria.gpkg;rt_tramo_vial;clase;entero;Clase de tramo por sus características de circulación (troncal / otros) (código)
+red_viaria.gpkg;rt_tramo_vial;clased;texto;Clase de tramo por sus características de circulación (troncal / otros) (descripción)
+red_viaria.gpkg;rt_tramo_vial;codigo;texto;Código único de vía (INE/DGC)
+red_viaria.gpkg;rt_tramo_vial;dgc_via;texto;Código único de vía (DG Catastro)
+red_viaria.gpkg;rt_tramo_vial;estadofis;entero;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (código)
+red_viaria.gpkg;rt_tramo_vial;estadofisd;texto;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (descripción)
+red_viaria.gpkg;rt_tramo_vial;firme;entero;Tipo de firme de la calzada (código)
+red_viaria.gpkg;rt_tramo_vial;firmed;texto;Tipo de firme de la calzada (descripción)
+red_viaria.gpkg;rt_tramo_vial;fuente_t;entero;Origen de los datos (código)
+red_viaria.gpkg;rt_tramo_vial;fuente_td;texto;Origen de los datos (descripción)
+red_viaria.gpkg;rt_tramo_vial;fuente_v;entero;Origen de los datos (código)
+red_viaria.gpkg;rt_tramo_vial;fuente_vd;texto;Origen de los datos (descripción)
+red_viaria.gpkg;rt_tramo_vial;id_tramo;entero;Identificador único del elemento (clave primaria)
+red_viaria.gpkg;rt_tramo_vial;id_vial;entero;Identificador único del elemento (clave primaria)
+red_viaria.gpkg;rt_tramo_vial;ncarriles;texto;Número de carriles de la calzada
+red_viaria.gpkg;rt_tramo_vial;nombre;texto;Nombre del vial
+red_viaria.gpkg;rt_tramo_vial;nombre_alt;texto;Nombre alternativo del vial
+red_viaria.gpkg;rt_tramo_vial;orden;texto;Clasificación basada en la importancia de la carretera en la red (código)
+red_viaria.gpkg;rt_tramo_vial;ordend;texto;Clasificación basada en la importancia de la carretera en la red (descripción)
+red_viaria.gpkg;rt_tramo_vial;sentido;entero;Sentido de circulación de la calzada (código)
+red_viaria.gpkg;rt_tramo_vial;sentidod;texto;Sentido de circulación de la calzada (descripción)
+red_viaria.gpkg;rt_tramo_vial;situacion;entero;Valor de la posición vertical relativa respecto a la superficie (código)
+red_viaria.gpkg;rt_tramo_vial;situaciond;texto;Valor de la posición vertical relativa respecto a la superficie (código)
+red_viaria.gpkg;rt_tramo_vial;tipo geometria;3D LineString;
+red_viaria.gpkg;rt_tramo_vial;tipo_tramd;texto;Tipología de tramo en relación al eje de la vía (descripción)
+red_viaria.gpkg;rt_tramo_vial;tipo_tramo;entero;Tipología de tramo en relación al eje de la vía (código)
+red_viaria.gpkg;rt_tramo_vial;tipo_vial;entero;Tipologías de viales (código)
+red_viaria.gpkg;rt_tramo_vial;tipo_viald;texto;Tipologías de viales (descripción)
+red_viaria.gpkg;rt_tramo_vial;tipovehic;texto;Usuarios que pueden transitar por la calzada (código)
+red_viaria.gpkg;rt_tramo_vial;tipovehicd;texto;Usuarios que pueden transitar por la calzada (descripción)
+red_viaria.gpkg;rt_tramo_vial;titular;entero;Titular de la infraestructura (código)
+red_viaria.gpkg;rt_tramo_vial;titulard;texto;Titular de la infraestructura (descripción)
+rt_aerea.gpkg;rt_aerodromo_p;adm_aero;texto;Nombre de la organización a cargo del aeródromo
+rt_aerea.gpkg;rt_aerodromo_p;aig;entero;
+rt_aerea.gpkg;rt_aerodromo_p;aigd;texto;
+rt_aerea.gpkg;rt_aerodromo_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_aerea.gpkg;rt_aerodromo_p;arp;entero;Punto de referencia aeroportuario (código)
+rt_aerea.gpkg;rt_aerodromo_p;arpd;texto;Punto de referencia aeroportuario (descripción)
+rt_aerea.gpkg;rt_aerodromo_p;categoria;entero;Categoría del aeropuerto en función del tipo de vuelos (código)
+rt_aerea.gpkg;rt_aerodromo_p;categoriad;texto;Categoría del aeropuerto en función del tipo de vuelos (descripción )
+rt_aerea.gpkg;rt_aerodromo_p;cod_iata;texto;Código IATA
+rt_aerea.gpkg;rt_aerodromo_p;cod_icao;texto;Código OACI
+rt_aerea.gpkg;rt_aerodromo_p;elev;texto;Elevación del aeródromo
+rt_aerea.gpkg;rt_aerodromo_p;elev_datum;texto;Datum en el que se expresa la elevación
+rt_aerea.gpkg;rt_aerodromo_p;elev_unid;entero;Unidad de medida de la elevación (código)
+rt_aerea.gpkg;rt_aerodromo_p;elev_unidd;texto;Unidad de medida de la elevación (descripción)
+rt_aerea.gpkg;rt_aerodromo_p;estadofis;entero;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (código)
+rt_aerea.gpkg;rt_aerodromo_p;estadofisd;texto;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (descripción)
+rt_aerea.gpkg;rt_aerodromo_p;fuente;entero;Origen de los datos (código)
+rt_aerea.gpkg;rt_aerodromo_p;fuented;texto;Origen de los datos (descripción)
+rt_aerea.gpkg;rt_aerodromo_p;gestion;entero;Tipología de autoridad que gestiona el funcionamiento de la infraestructura (código)
+rt_aerea.gpkg;rt_aerodromo_p;gestiond;texto;Tipología de autoridad que gestiona el funcionamiento de la infraestructura (descripción)
+rt_aerea.gpkg;rt_aerodromo_p;id_aerodro;entero;Identificador único del elemento (clave primaria)
+rt_aerea.gpkg;rt_aerodromo_p;nombre;texto;Nombre de la infraestructura de modo aéreo
+rt_aerea.gpkg;rt_aerodromo_p;red_tent;entero;Pertenencia a red TenT (código)
+rt_aerea.gpkg;rt_aerodromo_p;red_tentd;texto;Pertenencia a red TenT (descripción)
+rt_aerea.gpkg;rt_aerodromo_p;t_aerodro;entero;Tipo del aeródromo (código)
+rt_aerea.gpkg;rt_aerodromo_p;t_aerodrod;texto;Tipo del aeródromo (descripción)
+rt_aerea.gpkg;rt_aerodromo_p;tipo geometria;3D Point;
+rt_aerea.gpkg;rt_aerodromo_p;uso;entero;Uso en función de la autoridad que gestiona el tráfico interior (código)
+rt_aerea.gpkg;rt_aerodromo_p;usod;texto;Uso en función de la autoridad que gestiona el tráfico interior (descripción)
+rt_aerea.gpkg;rt_areaaereo_s;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_aerea.gpkg;rt_areaaereo_s;anchura;texto;Anchura del elemento de área
+rt_aerea.gpkg;rt_areaaereo_s;comp_sup;entero;Composición de la superficie del elemento (código)
+rt_aerea.gpkg;rt_areaaereo_s;comp_supd;texto;Composición de la superficie del elemento (descripción)
+rt_aerea.gpkg;rt_areaaereo_s;designador;texto;Identificador textual único del elemento.
+rt_aerea.gpkg;rt_areaaereo_s;fuente;entero;Origen de los datos (código)
+rt_aerea.gpkg;rt_areaaereo_s;fuented;texto;Origen de los datos (descripción)
+rt_aerea.gpkg;rt_areaaereo_s;id_aerodro;entero;Clave externa: relaciona el elemento con la tabla rt_aerodromo_p
+rt_aerea.gpkg;rt_areaaereo_s;id_area;entero;Identificador único del elemento (clave primaria)
+rt_aerea.gpkg;rt_areaaereo_s;longitud;texto;Longitud del elemento de área
+rt_aerea.gpkg;rt_areaaereo_s;nombre;texto;Nombre de la infraestructura de modo aéreo
+rt_aerea.gpkg;rt_areaaereo_s;tip_area;entero;Tipo de superficie relacionada con la red de transporte aéreo (código)
+rt_aerea.gpkg;rt_areaaereo_s;tip_aread;texto;Tipo de superficie relacionada con la red de transporte aéreo (descripción)
+rt_aerea.gpkg;rt_areaaereo_s;tip_pista;entero;Tipo de pista de aterrizaje (código)
+rt_aerea.gpkg;rt_areaaereo_s;tip_pistad;texto;Tipo de pista de aterrizaje (descripción)
+rt_aerea.gpkg;rt_areaaereo_s;tipo geometria;3D Polygon;
+rt_aerea.gpkg;rt_nodoaereo_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_aerea.gpkg;rt_nodoaereo_p;id_aerodro;entero;Clave externa: relaciona el elemento con la tabla rt_aerodromo_p
+rt_aerea.gpkg;rt_nodoaereo_p;id_nodoaer;entero;Identificador único del elemento (clave primaria)
+rt_aerea.gpkg;rt_nodoaereo_p;tipo geometria;3D Point;
+rt_cable.gpkg;rt_cable_l;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_cable.gpkg;rt_cable_l;fuente;entero;Origen de los datos (código)
+rt_cable.gpkg;rt_cable_l;fuented;texto;Origen de los datos (descripción)
+rt_cable.gpkg;rt_cable_l;id_cable;entero;Identificador único del elemento (clave primaria)
+rt_cable.gpkg;rt_cable_l;id_tramoc;entero;Identificador único del elemento (clave primaria)
+rt_cable.gpkg;rt_cable_l;nombre;texto;Nombre de la infraestructura de modo por cable
+rt_cable.gpkg;rt_cable_l;tipo geometria;LineString;
+rt_cable.gpkg;rt_cable_l;tipo_cabld;texto;Tipo de transporte por cable (descripción)
+rt_cable.gpkg;rt_cable_l;tipo_cable;entero;Tipo de transporte por cable (código)
+rt_cable.gpkg;rt_nodocable_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_cable.gpkg;rt_nodocable_p;fuente;entero;Origen de los datos (código)
+rt_cable.gpkg;rt_nodocable_p;fuented;texto;Origen de los datos (descripción)
+rt_cable.gpkg;rt_nodocable_p;id_nodoc;entero;Identificador único del elemento (clave primaria)
+rt_cable.gpkg;rt_nodocable_p;id_tramoc;entero;Clave externa: relaciona el elemento con la tabla rt_cable_l
+rt_cable.gpkg;rt_nodocable_p;tipo geometria;Point;
+rt_ffcc.gpkg;rt_areaffcc_s;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_ffcc.gpkg;rt_areaffcc_s;id_areafc;entero;Identificador único del elemento (clave primaria)
+rt_ffcc.gpkg;rt_areaffcc_s;id_estfc;entero;Clave externa: relaciona el elemento con la tabla rt_estacionffcc_p
+rt_ffcc.gpkg;rt_areaffcc_s;nombre;texto;Nombre de la infraestructura de modo ferroviario
+rt_ffcc.gpkg;rt_areaffcc_s;tip_areafc;entero;Tipo de área ferroviaria (código)
+rt_ffcc.gpkg;rt_areaffcc_s;tip_areafd;texto;Tipo de área ferroviaria (descripción)
+rt_ffcc.gpkg;rt_areaffcc_s;tipo geometria;3D Polygon;
+rt_ffcc.gpkg;rt_estacionffcc_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_ffcc.gpkg;rt_estacionffcc_p;cod_est;texto;Código de estación
+rt_ffcc.gpkg;rt_estacionffcc_p;estadofis;entero;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (código)
+rt_ffcc.gpkg;rt_estacionffcc_p;estadofisd;texto;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (descripción)
+rt_ffcc.gpkg;rt_estacionffcc_p;id_estfc;entero;Identificador único del elemento (clave primaria)
+rt_ffcc.gpkg;rt_estacionffcc_p;n_andenes;texto;Número de andenes
+rt_ffcc.gpkg;rt_estacionffcc_p;nombre;texto;Nombre de la infraestructura de modo ferroviario
+rt_ffcc.gpkg;rt_estacionffcc_p;situacion;entero;Valor de la posición vertical relativa respecto a la superficie (código)
+rt_ffcc.gpkg;rt_estacionffcc_p;situaciond;texto;Valor de la posición vertical relativa respecto a la superficie (código)
+rt_ffcc.gpkg;rt_estacionffcc_p;tipo geometria;3D Point;
+rt_ffcc.gpkg;rt_estacionffcc_p;tipo_estfc;entero;Tipo de estación ferroviaria (código)
+rt_ffcc.gpkg;rt_estacionffcc_p;tipo_estfd;texto;Tipo de estación ferroviaria (descripción)
+rt_ffcc.gpkg;rt_estacionffcc_p;tipo_linea_est;texto;Tipos de líneas ferroviarias que pasan por la estación (código)
+rt_ffcc.gpkg;rt_estacionffcc_p;tipo_ln_d;texto;Tipos de líneas ferroviarias que pasan por la estación (descripción)
+rt_ffcc.gpkg;rt_estacionffcc_p;tipo_uso;entero;Uso actual de la estación (código)
+rt_ffcc.gpkg;rt_estacionffcc_p;tipo_usod;texto;Uso actual de la estación (descripción)
+rt_ffcc.gpkg;rt_nodoffcc_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_ffcc.gpkg;rt_nodoffcc_p;id_estfc;decimal;Clave externa: relaciona el elemento con la tabla rt_estacionffcc_p
+rt_ffcc.gpkg;rt_nodoffcc_p;id_nodofc;entero;Identificador único del elemento (clave primaria)
+rt_ffcc.gpkg;rt_nodoffcc_p;id_tramo;entero;Clave externa: relaciona el elemento con la tabla rt_tramofc_linea
+rt_ffcc.gpkg;rt_nodoffcc_p;tip_nodofc;entero;Tipo de nodo (código)
+rt_ffcc.gpkg;rt_nodoffcc_p;tip_nodofd;texto;Tipo de nodo (descripción)
+rt_ffcc.gpkg;rt_nodoffcc_p;tipo geometria;3D Point;
+rt_ffcc.gpkg;rt_pkffcc_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_ffcc.gpkg;rt_pkffcc_p;fuente;entero;Origen de los datos (código)
+rt_ffcc.gpkg;rt_pkffcc_p;fuented;texto;Origen de los datos (descripción)
+rt_ffcc.gpkg;rt_pkffcc_p;id_pk;entero;Identificador único del elemento (clave primaria)
+rt_ffcc.gpkg;rt_pkffcc_p;id_tramo;entero;Clave externa: relaciona el elemento con la tabla rt_tramofc_linea
+rt_ffcc.gpkg;rt_pkffcc_p;numero;decimal;
+rt_ffcc.gpkg;rt_pkffcc_p;tipo geometria;Unknown;
+rt_ffcc.gpkg;rt_tramofc_linea;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_ffcc.gpkg;rt_tramofc_linea;ancho_via;entero;Ancho de vía (código)
+rt_ffcc.gpkg;rt_tramofc_linea;ancho_viad;texto;Ancho de vía (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;codigo;texto;Código de tramo de línea ferroviaria
+rt_ffcc.gpkg;rt_tramofc_linea;electrific;entero;Vía electrificada (código)
+rt_ffcc.gpkg;rt_tramofc_linea;electrifid;texto;Vía electrificada (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;estadofis;entero;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (código)
+rt_ffcc.gpkg;rt_tramofc_linea;estadofisd;texto;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;fuente;entero;Origen de los datos (código)
+rt_ffcc.gpkg;rt_tramofc_linea;fuente_l;entero;Origen de los datos (código)
+rt_ffcc.gpkg;rt_tramofc_linea;fuente_ld;texto;Origen de los datos (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;fuented;texto;Origen de los datos (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;id_lineafc;entero;Identificador único del elemento (clave primaria)
+rt_ffcc.gpkg;rt_tramofc_linea;id_tramo;entero;Identificador único del elemento (clave primaria)
+rt_ffcc.gpkg;rt_tramofc_linea;n_vias;texto;Número de vías
+rt_ffcc.gpkg;rt_tramofc_linea;nombre;texto;Nombre de la línea ferroviaria
+rt_ffcc.gpkg;rt_tramofc_linea;red_tent;entero;Pertenencia a red TenT (código)
+rt_ffcc.gpkg;rt_tramofc_linea;red_tentd;texto;Pertenencia a red TenT (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;situacion;entero;Valor de la posición vertical relativa respecto a la superficie (código)
+rt_ffcc.gpkg;rt_tramofc_linea;situaciond;texto;Valor de la posición vertical relativa respecto a la superficie (código)
+rt_ffcc.gpkg;rt_tramofc_linea;tipo geometria;3D LineString;
+rt_ffcc.gpkg;rt_tramofc_linea;tipo_linea;entero;Tipo de transporte sobre raíl (código)
+rt_ffcc.gpkg;rt_tramofc_linea;tipo_lined;texto;Tipo de transporte sobre raíl (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;tipo_tramd;texto;Pertenencia o no a una playa de vías (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;tipo_tramo;entero;Pertenencia o no a una playa de vías (código)
+rt_ffcc.gpkg;rt_tramofc_linea;titular;entero;Titular de la infraestructura (código)
+rt_ffcc.gpkg;rt_tramofc_linea;titulard;texto;Titular de la infraestructura (descripción)
+rt_ffcc.gpkg;rt_tramofc_linea;uso_ppal;entero;Uso predominante de la línea a la que pertenece el tramo (código)
+rt_ffcc.gpkg;rt_tramofc_linea;uso_ppald;texto;Uso predominante de la línea a la que pertenece el tramo (descripción)
+rt_intermodal.gpkg;rt_conexion_a;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_intermodal.gpkg;rt_conexion_a;id_conex;entero;Identificador único del elemento (clave primaria)
+rt_intermodal.gpkg;rt_conexion_a;id_nodo1;entero;Clave externa: relaciona el elemento con la tabla rt_nodoctra_p/rt_nodoffcc_p
+rt_intermodal.gpkg;rt_conexion_a;id_nodo2;entero;Clave externa: relaciona el elemento con la tabla rt_nodoffcc_p/rt_nodomar_p/rt_nodoaer_p/rt_nodocable_p
+rt_intermodal.gpkg;rt_conexion_a;nombre;texto;Nombre de la conexión intermodal
+rt_intermodal.gpkg;rt_conexion_a;tipo geometria;LineString;
+rt_vias_navegables.gpkg;rt_areamar_s;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_vias_navegables.gpkg;rt_areamar_s;darsena;texto;Denominación de la dársena en los Puertos de Interés General
+rt_vias_navegables.gpkg;rt_areamar_s;fuente;entero;Origen de los datos (código)
+rt_vias_navegables.gpkg;rt_areamar_s;fuented;texto;Origen de los datos (descripción)
+rt_vias_navegables.gpkg;rt_areamar_s;id_areamar;entero;Identificador único del elemento (clave primaria)
+rt_vias_navegables.gpkg;rt_areamar_s;id_puerto;entero;Clave externa: relaciona el elemento con la tabla rt_puerto_p
+rt_vias_navegables.gpkg;rt_areamar_s;nombre;texto;Nombre de la infraestructura de modo marítimo
+rt_vias_navegables.gpkg;rt_areamar_s;tipo geometria;3D Polygon;
+rt_vias_navegables.gpkg;rt_lineamar_l;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_vias_navegables.gpkg;rt_lineamar_l;destino;texto;Puerto de destino de línea marítima regular
+rt_vias_navegables.gpkg;rt_lineamar_l;fuente;entero;Origen de los datos (código)
+rt_vias_navegables.gpkg;rt_lineamar_l;fuented;texto;Origen de los datos (descripción)
+rt_vias_navegables.gpkg;rt_lineamar_l;id_linmar;entero;Identificador único del elemento (clave primaria)
+rt_vias_navegables.gpkg;rt_lineamar_l;origen;texto;Puerto de origen de línea marítima regular
+rt_vias_navegables.gpkg;rt_lineamar_l;red_tent;entero;Pertenencia a red TenT (código)
+rt_vias_navegables.gpkg;rt_lineamar_l;red_tentd;texto;Pertenencia a red TenT (descripción)
+rt_vias_navegables.gpkg;rt_lineamar_l;tipo geometria;3D LineString;
+rt_vias_navegables.gpkg;rt_nodomar_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_vias_navegables.gpkg;rt_nodomar_p;id_linmar;decimal;Clave externa: relaciona el elemento con la tabla rt_lineamar_l
+rt_vias_navegables.gpkg;rt_nodomar_p;id_nodomar;entero;Identificador único del elemento (clave primaria)
+rt_vias_navegables.gpkg;rt_nodomar_p;id_puerto;entero;Clave externa: relaciona el elemento con la tabla rt_puerto_p
+rt_vias_navegables.gpkg;rt_nodomar_p;tipo geometria;3D Point;
+rt_vias_navegables.gpkg;rt_puerto_p;alta_db;texto;Fecha de alta o modificación en la base de datos
+rt_vias_navegables.gpkg;rt_puerto_p;autoridadp;texto;Denominación de la autoridad portuaria
+rt_vias_navegables.gpkg;rt_puerto_p;cod_puerto;texto;Código del puerto UN/LOCODE
+rt_vias_navegables.gpkg;rt_puerto_p;estadofis;entero;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (código)
+rt_vias_navegables.gpkg;rt_puerto_p;estadofisd;texto;Estado físico en que se encuentra la infraestructura en relación a su terminación y uso (descripción)
+rt_vias_navegables.gpkg;rt_puerto_p;fuente;entero;Origen de los datos (código)
+rt_vias_navegables.gpkg;rt_puerto_p;fuented;texto;Origen de los datos (descripción)
+rt_vias_navegables.gpkg;rt_puerto_p;id_pig;texto;Código de identificación de Puerto de Interés General
+rt_vias_navegables.gpkg;rt_puerto_p;id_puerto;entero;Identificador único del elemento (clave primaria)
+rt_vias_navegables.gpkg;rt_puerto_p;nombre;texto;Nombre de la infraestructura de modo marítimo
+rt_vias_navegables.gpkg;rt_puerto_p;nombre_alt;texto;Nombre alternativo de la infraestructura de modo marítimo
+rt_vias_navegables.gpkg;rt_puerto_p;punto_pig;entero;Localización principal asociada al Puerto de Interés General (código)
+rt_vias_navegables.gpkg;rt_puerto_p;punto_pigd;texto;Localización principal asociada al Puerto de Interés General (descripción)
+rt_vias_navegables.gpkg;rt_puerto_p;red_tent;entero;Pertenencia a red TenT (código)
+rt_vias_navegables.gpkg;rt_puerto_p;red_tentd;texto;Pertenencia a red TenT (descripción)
+rt_vias_navegables.gpkg;rt_puerto_p;tipo geometria;3D Point;
+rt_vias_navegables.gpkg;rt_puerto_p;titular;entero;Titular de la infraestructura (código)
+rt_vias_navegables.gpkg;rt_puerto_p;titulard;texto;Titular de la infraestructura (descripción)

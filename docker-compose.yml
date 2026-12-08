@@ -1,0 +1,61 @@
+name: mapa-calor-inversion-carreteras
+
+# 3 contenedores:  web (nginx)  ->  app (Python)  ->  db (PostgreSQL)
+# Usuario y contraseña de la base de datos en .env (plantilla: .env.example; sin .env se usan los valores por defecto de abajo)
+
+services:
+  # 1) Base de datos. Accesible desde DBeaver en localhost:5432
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-carreteras}
+      POSTGRES_USER: ${POSTGRES_USER:-carreteras}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-carreteras_local}
+    ports:
+      - "127.0.0.1:5432:5432"            # solo desde este PC
+    volumes:
+      - db-data:/var/lib/postgresql/data  # los datos sobreviven a docker compose down
+      - ./db:/docker-entrypoint-initdb.d:ro   # crea las tablas la primera vez (01_tablas, 02_vistas, 03_inie, 04_prediccion)
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  # 2) Código que controla todo: carga CSV/GPKG en la BD, predice la inversión, genera los datos del mapa y los sirve (API en :8000)
+  app:
+    build: ./app
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-carreteras}:${POSTGRES_PASSWORD:-carreteras_local}@db:5432/${POSTGRES_DB:-carreteras}
+      RECARGAR: ${RECARGAR:-0}            # 1 = vaciar las tablas y volver a cargar los CSV/GPKG al arrancar
+    volumes:
+      - ./datos/fuentes:/fuentes:ro        # datos originales: ign/, dgt/, trafico/, inversion/
+      - modelos:/modelos                 # modelo de predicción entrenado (persiste entre arranques)
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/data/resumen.json')"]
+      interval: 10s
+      timeout: 5s
+      start_period: 300s                 # la primera carga del mapa tarda unos minutos
+      retries: 5
+    restart: unless-stopped
+
+  # 3) Web: http://localhost:8080
+  web:
+    image: nginx:1.27-alpine
+    depends_on:
+      app:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    restart: unless-stopped
+
+volumes:
+  db-data:
+  modelos:
